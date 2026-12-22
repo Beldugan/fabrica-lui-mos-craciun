@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabrica lui Moș Crăciun · Santa's Factory</title>
+<meta name="description" content="Joc 3D de inginerie pentru copii: proiectezi linii automate cu benzi, senzori, pârghii, scripeți și brațe robotice, apoi te întreci cu fabrica rivală.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main id="stage"><canvas id="c"></canvas><div id="labels"></div></main>
+<header id="top"></header>
+<aside id="palette"></aside>
+<aside id="panel" hidden></aside>
+<div id="bar"></div>
+<div id="toast" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<section id="screen" hidden></section>
+<div id="modal" hidden><div class="card" id="mcard"></div></div>
+<div id="loading"><div>🎄</div><p>Se aprind luminile în fabrică…<br><small>Switching on the factory lights…</small></p></div>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/vendor/RoomEnvironment.js"></script>
+<script src="assets/vendor/OrbitControls.js"></script>
+<script src="assets/vendor/BufferGeometryUtils.js"></script>
+<script src="assets/js/sim.js"></script>
+<script src="assets/js/levels.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/sound.js"></script>
+<script src="assets/js/kit.js"></script>
+<script src="assets/js/models.js"></script>
+<script src="assets/js/view.js"></script>
+<script src="assets/js/labs.js"></script>
+<script src="assets/js/game.js"></script>
+</body>
+</html>
